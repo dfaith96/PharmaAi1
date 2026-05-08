@@ -1,0 +1,122 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — PharmaAI</title>
+  <meta name="description" content="Privacy Policy for the PharmaAI website prototype." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="PharmaAI home">
+        <span class="brand-mark" aria-hidden="true">PA</span>
+        <span class="brand-text">PharmaAI</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html#platform">Platform</a>
+        <a href="index.html#use-cases">Use cases</a>
+        <a href="index.html#how">How it works</a>
+        <a href="index.html#resources">Resources</a>
+      </nav>
+      <div class="header-cta">
+        <button class="btn ghost" id="themeToggle" type="button" aria-label="Toggle theme">Theme</button>
+        <a class="btn" href="index.html#contact">Request demo</a>
+      </div>
+      <button class="hamburger" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="index.html#platform">Platform</a>
+        <a href="index.html#use-cases">Use cases</a>
+        <a href="index.html#how">How it works</a>
+        <a href="index.html#resources">Resources</a>
+        <a class="btn full" href="index.html#contact">Request demo</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <div class="content">
+        <h1>Privacy Policy</h1>
+        <p class="muted"><strong>Last updated:</strong> 6 May 2026</p>
+
+        <p>
+          This Privacy Policy describes how the <strong>PharmaAI</strong> website prototype (the “Site”) handles
+          information. This Site is a static demo: it does not include user accounts, server-side processing, or a
+          production analytics stack.
+        </p>
+
+        <h2>Information we collect</h2>
+        <ul>
+          <li><strong>Theme preference:</strong> The Site stores a local theme setting in your browser using <code>localStorage</code>.</li>
+          <li><strong>Demo form:</strong> The “Request demo” form is client-side only; submissions are not sent anywhere.</li>
+        </ul>
+
+        <h2>How we use information</h2>
+        <ul>
+          <li>To remember your theme preference for a better browsing experience.</li>
+          <li>To display an on-page confirmation message after the demo form is submitted.</li>
+        </ul>
+
+        <h2>Cookies</h2>
+        <p>
+          The Site itself does not set cookies. Third-party services (such as Google Fonts) may set or use cookies
+          according to their own policies.
+        </p>
+
+        <h2>Third-party links</h2>
+        <p>
+          The Site links to external resources (for example FDA, WHO, and EMA pages). We are not responsible for the
+          privacy practices of those sites.
+        </p>
+
+        <h2>Healthcare data notice</h2>
+        <p>
+          PharmaAI as a product concept may process healthcare data in real deployments. Any production implementation
+          should follow applicable laws and standards (e.g., HIPAA where relevant), and should include appropriate data
+          minimization, consent, security, and governance.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          For privacy questions about this Site prototype, contact <a href="mailto:privacy@pharmaai.example">privacy@pharmaai.example</a>.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true">PA</span>
+          <span class="brand-text">PharmaAI</span>
+        </div>
+        <p class="muted">AI for safer, more effective, more accessible medicines.</p>
+      </div>
+
+      <div class="footer-links" aria-label="Footer">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </div>
+
+      <div class="footer-meta muted">
+        <span>© <span id="year"></span> PharmaAI</span>
+        <span class="sep">•</span>
+        <a class="muted" href="index.html">Back to home</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

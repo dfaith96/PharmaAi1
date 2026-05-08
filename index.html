@@ -1,0 +1,416 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PharmaAI — Safer, More Effective Medicines for Everyone</title>
+  <meta name="description" content="PharmaAI is a digital AI platform for drug safety, effectiveness, and access—analyzing medication performance across populations, environments, and real-world conditions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="PharmaAI home">
+        <span class="brand-mark" aria-hidden="true">PA</span>
+        <span class="brand-text">PharmaAI</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#platform">Platform</a>
+        <a href="#use-cases">Products &amp; Service Features</a>
+        <a href="#how">How it works</a>
+        <a href="#resources">Resources</a>
+      </nav>
+
+      <div class="header-cta">
+        <button class="btn ghost" id="themeToggle" type="button" aria-label="Toggle theme">Theme</button>
+        <a class="btn" href="#contact">Request demo</a>
+      </div>
+
+      <button class="hamburger" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#platform">Platform</a>
+        <a href="#use-cases">Products &amp; Service Features</a>
+        <a href="#how">How it works</a>
+        <a href="#resources">Resources</a>
+        <a class="btn full" href="#contact">Request demo</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="pill">Digital platform • AI for pharmacovigilance & real‑world evidence</p>
+          <h1>Safer, more effective medicines—across every population and condition.</h1>
+          <p class="lead">
+            PharmaAI analyzes how medications perform in the real world across different populations, environments, and
+            clinical contexts—so teams can detect safety signals earlier, refine effectiveness insights, and improve access.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#contact">Request a demo</a>
+            <a class="btn ghost" href="#resources">Explore resources</a>
+          </div>
+
+          <div class="metrics" role="list" aria-label="Platform highlights">
+            <div class="metric" role="listitem">
+              <div class="metric-kpi">Signal detection</div>
+              <div class="metric-sub">Earlier identification of potential adverse events</div>
+            </div>
+            <div class="metric" role="listitem">
+              <div class="metric-kpi">Subgroup insights</div>
+              <div class="metric-sub">Performance by age, sex, comorbidities, genomics, geography</div>
+            </div>
+            <div class="metric" role="listitem">
+              <div class="metric-kpi">Access intelligence</div>
+              <div class="metric-sub">Barriers, affordability, and availability signals</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="PharmaAI dashboard preview">
+          <div class="card">
+            <div class="card-top">
+              <div class="dot red"></div>
+              <div class="dot yellow"></div>
+              <div class="dot green"></div>
+              <div class="card-title">Safety & Effectiveness Monitor</div>
+            </div>
+            <div class="card-body">
+              <div class="spark-row">
+                <div>
+                  <div class="label">Medication</div>
+                  <div class="value">ExampleDrug XR</div>
+                </div>
+                <div>
+                  <div class="label">Population</div>
+                  <div class="value">Older adults (65+)</div>
+                </div>
+              </div>
+
+              <div class="signal">
+                <div class="signal-head">
+                  <span class="badge warn">Potential signal</span>
+                  <span class="muted">Updated weekly</span>
+                </div>
+                <p class="signal-text">
+                  Higher than expected reports of <strong>hypotension</strong> when co‑administered with
+                  <strong>diuretics</strong> in hot climates.
+                </p>
+                <div class="mini-grid">
+                  <div class="mini">
+                    <div class="mini-k">ROR</div>
+                    <div class="mini-v">1.8</div>
+                  </div>
+                  <div class="mini">
+                    <div class="mini-k">Confidence</div>
+                    <div class="mini-v">Medium</div>
+                  </div>
+                  <div class="mini">
+                    <div class="mini-k">Suggested action</div>
+                    <div class="mini-v">Review label & guidance</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="chips" aria-label="Inputs">
+                <span class="chip">EHR / claims</span>
+                <span class="chip">Registries</span>
+                <span class="chip">Spontaneous reports</span>
+                <span class="chip">Literature</span>
+                <span class="chip">Weather / environment</span>
+              </div>
+
+              <p class="fineprint">
+                Prototype visualization for demonstration only. Not medical advice.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="platform">
+      <div class="container">
+        <div class="section-head">
+          <h2>What PharmaAI does</h2>
+          <p class="muted">A unified platform to improve drug safety, effectiveness, and access with evidence you can audit.</p>
+        </div>
+
+        <div class="cards">
+          <article class="feature">
+            <h3>Drug safety intelligence</h3>
+            <p>
+              Detect and triage potential safety signals using AI‑assisted case processing, de‑duplication, and
+              disproportionality analytics—then route investigations to the right teams.
+            </p>
+            <ul>
+              <li>Signal scoring with uncertainty and rationale</li>
+              <li>Population & co‑medication stratification</li>
+              <li>Explainable summaries for review</li>
+            </ul>
+          </article>
+
+          <article class="feature">
+            <h3>Effectiveness in the real world</h3>
+            <p>
+              Combine real‑world data (EHR, claims, registries, digital health) with literature evidence to understand
+              how benefits and risks vary by context.
+            </p>
+            <ul>
+              <li>Confounding‑aware cohort comparisons</li>
+              <li>Outcome definitions you can version</li>
+              <li>Reproducible pipelines</li>
+            </ul>
+          </article>
+
+          <article class="feature">
+            <h3>Access & equity analytics</h3>
+            <p>
+              Identify where people can’t get the right medicine—because of supply, cost, geography, or policy—and
+              measure downstream clinical impact.
+            </p>
+            <ul>
+              <li>Availability and affordability indicators</li>
+              <li>Geospatial access mapping</li>
+              <li>Equity dashboards by subgroup</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="use-cases">
+      <div class="container">
+        <div class="section-head">
+          <h2>Products &amp; Service Features</h2>
+          <p class="muted">Core modules and implementation services that help teams improve safety, effectiveness, and access.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="panel">
+            <h3>Product: Safety Signal Studio</h3>
+            <p>Detect, triage, and investigate potential safety signals with audit-ready outputs.</p>
+            <div class="list">
+              <div class="li"><span class="k">Inputs</span><span class="v">Spontaneous reports, call centers, literature, EHR</span></div>
+              <div class="li"><span class="k">Outputs</span><span class="v">Signal briefs, monitoring reports, case narratives</span></div>
+              <div class="li"><span class="k">Controls</span><span class="v">Role‑based access, audit trails, review queues</span></div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Product: Population Insights</h3>
+            <p>Analyze medication performance across demographics, comorbidities, geography, and environment.</p>
+            <div class="list">
+              <div class="li"><span class="k">Stratify</span><span class="v">Pregnancy, renal/hepatic impairment, pediatrics, geriatrics</span></div>
+              <div class="li"><span class="k">Context</span><span class="v">Heat, altitude, seasonality, infectious outbreaks</span></div>
+              <div class="li"><span class="k">Result</span><span class="v">Actionable guidance for clinicians & labels</span></div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Product: RWE Workbench</h3>
+            <p>Run reproducible cohort and outcomes analyses to support monitoring and decision-making.</p>
+            <div class="list">
+              <div class="li"><span class="k">Design</span><span class="v">Cohorts, external controls, pragmatic analyses</span></div>
+              <div class="li"><span class="k">Govern</span><span class="v">Data provenance, versioning, reproducibility</span></div>
+              <div class="li"><span class="k">Share</span><span class="v">Publishable evidence packs</span></div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Service Feature: Access & Equity Analytics</h3>
+            <p>Identify access barriers (cost, supply, geography) and track equity impacts over time.</p>
+            <div class="list">
+              <div class="li"><span class="k">Monitor</span><span class="v">Dispensing patterns, stockouts, price signals</span></div>
+              <div class="li"><span class="k">Target</span><span class="v">Regions and subgroups most affected</span></div>
+              <div class="li"><span class="k">Act</span><span class="v">Policy and distribution interventions</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head">
+          <h2>How it works</h2>
+          <p class="muted">A modern evidence stack: ingest → standardize → analyze → explain → act.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-n">1</div>
+            <div>
+              <h3>Ingest</h3>
+              <p>Connect EHR/claims, registries, safety reports, and literature—plus optional environment layers.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">2</div>
+            <div>
+              <h3>Standardize</h3>
+              <p>Normalize terminology and structure to support consistent analytics and cross‑source comparisons.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">3</div>
+            <div>
+              <h3>Analyze</h3>
+              <p>Run safety signal detection, subgroup analyses, and RWE workflows with reproducible pipelines.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">4</div>
+            <div>
+              <h3>Explain</h3>
+              <p>Generate audit‑ready briefs: what changed, for whom, under what conditions, and why.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-n">5</div>
+            <div>
+              <h3>Act</h3>
+              <p>Route to review queues, create monitoring plans, and track outcomes over time.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout">
+          <div>
+            <h3>Responsible AI by design</h3>
+            <p class="muted">
+              PharmaAI is built for high‑stakes decisions: human‑in‑the‑loop review, audit trails, and transparent
+              uncertainty—so teams can trust and verify outputs.
+            </p>
+          </div>
+          <div class="callout-bullets">
+            <div class="bullet">Audit logs & provenance</div>
+            <div class="bullet">Bias & subgroup monitoring</div>
+            <div class="bullet">Security & access controls</div>
+            <div class="bullet">Model cards & change tracking</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="resources">
+      <div class="container">
+        <div class="section-head">
+          <h2>Resource library</h2>
+          <p class="muted">
+            Key public systems and definitions PharmaAI can align with. These links help teams learn, validate, and build
+            credible workflows.
+          </p>
+        </div>
+
+        <div class="resource-grid">
+          <a class="resource" href="https://www.fda.gov/drugs/drug-approvals-and-databases/fda-adverse-event-reporting-system-faers-database" target="_blank" rel="noreferrer">
+            <div class="resource-k">FDA FAERS</div>
+            <div class="resource-v">Post‑marketing adverse event reporting database (Jan 2004–present).</div>
+          </a>
+          <a class="resource" href="https://www.fda.gov/safety/fdas-sentinel-initiative" target="_blank" rel="noreferrer">
+            <div class="resource-k">FDA Sentinel</div>
+            <div class="resource-v">National active surveillance system for safety monitoring.</div>
+          </a>
+          <a class="resource" href="https://www.fda.gov/science-research/science-and-research-special-topics/real-world-evidence" target="_blank" rel="noreferrer">
+            <div class="resource-k">FDA RWE</div>
+            <div class="resource-v">Definitions of real‑world data and real‑world evidence; program overview.</div>
+          </a>
+          <a class="resource" href="https://www.who.int/teams/regulation-prequalification/regulation-and-safety/pharmacovigilance/networks/pidm" target="_blank" rel="noreferrer">
+            <div class="resource-k">WHO PIDM / VigiBase</div>
+            <div class="resource-v">Global pharmacovigilance network; VigiBase managed by Uppsala Monitoring Centre.</div>
+          </a>
+          <a class="resource" href="https://www.ema.europa.eu/en/human-regulatory/research-development/pharmacovigilance/eudravigilance" target="_blank" rel="noreferrer">
+            <div class="resource-k">EMA EudraVigilance</div>
+            <div class="resource-v">EU system for electronic exchange of safety reports and signal detection.</div>
+          </a>
+          <a class="resource" href="https://www.nih.gov/news-events/news-releases/nih-s-all-us-research-program-releases-first-genomic-dataset-nearly-100000-whole-genome-sequences" target="_blank" rel="noreferrer">
+            <div class="resource-k">NIH All of Us</div>
+            <div class="resource-v">Large diverse cohort data enabling population‑level insights.</div>
+          </a>
+        </div>
+
+        <p class="fineprint">
+          Sources are public references to support learning and context. PharmaAI should be evaluated and configured
+          according to your organization’s governance, regulatory, and privacy requirements.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact">
+          <div>
+            <h2>Request a demo</h2>
+            <p class="muted">Tell us what you’re trying to improve—safety operations, effectiveness insight, or access equity.</p>
+            <div class="contact-meta">
+              <div><span class="k">Email</span><span class="v"><a href="mailto:demo@pharmaai.example">demo@pharmaai.example</a></span></div>
+              <div><span class="k">Location</span><span class="v">Global • Remote‑first</span></div>
+              <div><span class="k">Focus</span><span class="v">Pharmacovigilance • RWE • Health equity</span></div>
+            </div>
+          </div>
+
+          <form class="form" id="demoForm">
+            <label>
+              <span>Name</span>
+              <input name="name" autocomplete="name" required />
+            </label>
+            <label>
+              <span>Work email</span>
+              <input name="email" type="email" autocomplete="email" required />
+            </label>
+            <label>
+              <span>Organization</span>
+              <input name="org" autocomplete="organization" />
+            </label>
+            <label>
+              <span>What are you solving?</span>
+              <textarea name="message" rows="4" placeholder="e.g., monitor safety signals for antihypertensives across heat exposure and comorbidities" required></textarea>
+            </label>
+            <button class="btn" type="submit">Send request</button>
+            <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true">PA</span>
+          <span class="brand-text">PharmaAI</span>
+        </div>
+        <p class="muted">AI for safer, more effective, more accessible medicines.</p>
+      </div>
+
+      <div class="footer-links" aria-label="Footer">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </div>
+
+      <div class="footer-meta muted">
+        <span>© <span id="year"></span> PharmaAI</span>
+        <span class="sep">•</span>
+        <span>Prototype website</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
